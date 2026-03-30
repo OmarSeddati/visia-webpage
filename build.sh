@@ -18,6 +18,7 @@ echo "" >> "$DIST_DIR/styles.css"
 
 # Ordre d'import identique à index.html
 CSS_FILES=(
+  "css/fonts.css"
   "css/tokens.css"
   "css/base.css"
   "css/layout.css"
