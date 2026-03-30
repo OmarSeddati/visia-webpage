@@ -1,0 +1,58 @@
+/* ============================================================
+   testimonials.css — Section témoignages / cas d'usage
+   ============================================================ */
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--sp-xl);
+}
+
+.testimonial-card {
+  padding: var(--sp-2xl);
+  text-align: center;
+}
+
+.testimonial-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 0 auto var(--sp-xl);
+  border: 2px solid var(--glass-border);
+}
+
+.testimonial-quote {
+  font-size: var(--fs-base);
+  font-style: italic;
+  color: var(--text-secondary);
+  line-height: var(--lh-relaxed);
+  margin-bottom: var(--sp-xl);
+  quotes: none;
+}
+
+.testimonial-author {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-xs);
+}
+
+.testimonial-name {
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+  color: var(--text-primary);
+}
+
+.testimonial-context {
+  font-size: var(--fs-xs);
+  color: var(--text-tertiary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* ── Responsive ───────────────────────────────── */
+@media (min-width: 768px) {
+  .testimonials-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

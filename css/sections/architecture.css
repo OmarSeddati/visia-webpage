@@ -1,0 +1,127 @@
+/* ============================================================
+   architecture.css — Section "Comment ça marche"
+   ============================================================ */
+
+.how-it-works .section-header,
+.how-it-works .architecture-grid,
+.how-it-works .architecture-text,
+.how-it-works .architecture-diagram {
+  /* Inherited styles apply */
+}
+
+.architecture-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--sp-3xl);
+  align-items: start;
+}
+
+.architecture-text p {
+  font-size: var(--fs-md);
+  margin-bottom: var(--sp-xl);
+}
+
+.architecture-highlights {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-md);
+}
+
+.architecture-highlights li {
+  position: relative;
+  padding-left: var(--sp-xl);
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+  line-height: var(--lh-relaxed);
+}
+
+.architecture-highlights li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 8px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent-gradient);
+}
+
+/* ── Diagram ──────────────────────────────────── */
+.architecture-diagram {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+}
+
+.arch-tier {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sp-sm);
+  padding: var(--sp-xl) var(--sp-2xl);
+  background: var(--bg-glass);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+  width: 100%;
+  max-width: 300px;
+  text-align: center;
+}
+
+.arch-tier--client {
+  border-left: 4px solid var(--accent-cyan);
+}
+
+.arch-tier--server {
+  border-left: 4px solid var(--accent-violet);
+}
+
+.arch-tier--ai {
+  border-left: 4px solid var(--accent-rose);
+}
+
+.arch-tier-badge {
+  font-size: var(--fs-base);
+  font-weight: var(--fw-bold);
+  color: var(--text-primary);
+}
+
+.arch-tier-tech {
+  font-size: var(--fs-xs);
+  color: var(--text-tertiary);
+  font-weight: var(--fw-medium);
+}
+
+/* ── Connector ────────────────────────────────── */
+.arch-connector {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: var(--sp-sm) 0;
+}
+
+.arch-connector::before {
+  content: '';
+  display: block;
+  width: 2px;
+  height: 24px;
+  background: linear-gradient(to bottom, var(--glass-border-hover), var(--glass-border));
+  border-radius: var(--radius-full);
+}
+
+.arch-connector-label {
+  font-size: var(--fs-xs);
+  color: var(--text-tertiary);
+  padding: var(--sp-xs) var(--sp-sm);
+}
+
+/* ── Responsive ───────────────────────────────── */
+@media (min-width: 768px) {
+  .architecture-grid {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+  }
+}

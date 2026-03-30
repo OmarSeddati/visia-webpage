@@ -1,0 +1,86 @@
+/* ============================================================
+   footer.css — Footer sombre
+   ============================================================ */
+
+.site-footer {
+  background: var(--bg-dark);
+  padding: var(--sp-3xl) 0;
+}
+
+.footer-grid {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sp-xl);
+  text-align: center;
+}
+
+.footer-logo-img {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-xs);
+  margin-bottom: var(--sp-xs);
+}
+
+.footer-logo {
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-bold);
+  background: var(--accent-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.footer-legal-links {
+  display: flex;
+  gap: var(--sp-lg);
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.footer-legal-links a {
+  font-size: var(--fs-xs);
+  color: var(--text-tertiary);
+  transition: color var(--transition-fast);
+}
+
+.footer-legal-links a:hover {
+  color: var(--text-inverse);
+}
+
+.footer-tagline {
+  font-size: var(--fs-sm);
+  color: var(--text-tertiary);
+  margin-top: var(--sp-xs);
+}
+
+.footer-links {
+  display: flex;
+  gap: var(--sp-xl);
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.footer-links a {
+  font-size: var(--fs-sm);
+  color: var(--text-tertiary);
+  transition: color var(--transition-fast);
+}
+
+.footer-links a:hover {
+  color: var(--text-inverse);
+}
+
+.footer-legal p {
+  font-size: var(--fs-xs);
+  color: var(--text-tertiary);
+}
+
+/* ── Responsive ───────────────────────────────── */
+@media (min-width: 768px) {
+  .footer-grid {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+  }
+}

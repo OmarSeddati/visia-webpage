@@ -1,0 +1,96 @@
+/* ============================================================
+   tokens.css — Design tokens Light Aura Glass
+   Dérivé du thème Aura Glass de VisIA (client/static/css/styles.css)
+   ============================================================ */
+
+:root {
+  /* ── Typography ─────────────────────────────── */
+  --font-primary: 'DM Sans', 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+
+  --fs-xs: 0.75rem;    /* 12px */
+  --fs-sm: 0.875rem;   /* 14px */
+  --fs-base: 1rem;     /* 16px */
+  --fs-md: 1.125rem;   /* 18px */
+  --fs-lg: 1.25rem;    /* 20px */
+  --fs-xl: 1.75rem;    /* 28px */
+  --fs-2xl: 2.25rem;   /* 36px */
+  --fs-3xl: 3rem;      /* 48px */
+  --fs-4xl: 3.5rem;    /* 56px */
+
+  --fw-light: 300;
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+
+  --lh-tight: 1.2;
+  --lh-normal: 1.5;
+  --lh-relaxed: 1.7;
+
+  /* ── Backgrounds (light theme) ─────────────── */
+  --bg-page: #F8F7FC;
+  --bg-section-alt: #F0EEF8;
+  --bg-glass: rgba(255, 255, 255, 0.65);
+  --bg-glass-hover: rgba(255, 255, 255, 0.85);
+  --bg-dark: #1A1A2E;
+
+  /* ── Text ───────────────────────────────────── */
+  --text-primary: #1A1A2E;
+  --text-secondary: #555570;
+  --text-tertiary: #8888A0;
+  --text-inverse: #F0F0F5;
+
+  /* ── Accents ────────────────────────────────── */
+  --accent-violet: #B464FF;
+  --accent-cyan: #00D4FF;
+  --accent-rose: #FF6EB4;
+  --accent-gradient: linear-gradient(135deg, #B464FF, #00D4FF);
+  --accent-gradient-reverse: linear-gradient(135deg, #00D4FF, #B464FF);
+
+  /* ── Semantic ───────────────────────────────── */
+  --success: #30D158;
+  --warning: #FFD60A;
+  --error: #FF453A;
+
+  /* ── Glass ──────────────────────────────────── */
+  --glass-border: rgba(180, 100, 255, 0.15);
+  --glass-border-hover: rgba(180, 100, 255, 0.3);
+  --glass-border-focus: rgba(180, 100, 255, 0.5);
+  --glass-shadow: 0 8px 32px rgba(180, 100, 255, 0.08);
+  --glass-shadow-hover: 0 12px 40px rgba(180, 100, 255, 0.14);
+  --glass-blur: blur(20px);
+
+  /* ── Spacing ────────────────────────────────── */
+  --sp-xs: 0.25rem;   /* 4px */
+  --sp-sm: 0.5rem;    /* 8px */
+  --sp-md: 0.75rem;   /* 12px */
+  --sp-lg: 1rem;      /* 16px */
+  --sp-xl: 1.5rem;    /* 24px */
+  --sp-2xl: 2rem;     /* 32px */
+  --sp-3xl: 3rem;     /* 48px */
+  --sp-4xl: 4rem;     /* 64px */
+  --sp-5xl: 6rem;     /* 96px */
+
+  /* ── Radius ─────────────────────────────────── */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-full: 9999px;
+
+  /* ── Easing & transitions ───────────────────── */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out-expo: cubic-bezier(0.87, 0, 0.13, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  --transition-fast: 150ms;
+  --transition-base: 250ms;
+  --transition-slow: 400ms;
+
+  /* ── Layout ─────────────────────────────────── */
+  --container-max: 1200px;
+  --container-padding: var(--sp-xl);
+  --section-padding: var(--sp-5xl) 0;
+  --header-height: 64px;
+}

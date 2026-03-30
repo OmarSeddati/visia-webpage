@@ -1,0 +1,54 @@
+/* ============================================================
+   stats.css — Bannière compteurs animés
+   ============================================================ */
+
+.stats {
+  background:
+    linear-gradient(135deg, rgba(180, 100, 255, 0.06), rgba(0, 212, 255, 0.06)),
+    var(--bg-page);
+  padding: var(--sp-4xl) 0;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--sp-2xl);
+  text-align: center;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sp-sm);
+}
+
+.stat-number {
+  font-size: var(--fs-4xl);
+  font-weight: var(--fw-bold);
+  background: var(--accent-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  line-height: 1;
+}
+
+.stat-label {
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-semibold);
+  color: var(--text-tertiary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* ── Responsive ───────────────────────────────── */
+@media (min-width: 640px) {
+  .stats-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--sp-3xl);
+  }
+
+  .stat-number {
+    font-size: var(--fs-4xl);
+  }
+}

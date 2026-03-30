@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VisIA — Smart visual assistant for visually impaired people</title>
+  <meta name="description" content="VisIA is a smartphone app that helps visually impaired people perceive and understand their surroundings, compatible with smart glasses.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="VisIA — Smart visual assistant">
+  <meta property="og:description" content="Smartphone visual assistance app for visually impaired people. Compatible with smart glasses. Vision, reading, recognition — all by voice.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="../assets/og-image.png">
+  <meta name="robots" content="index, follow">
+  <link rel="alternate" hreflang="fr" href="../">
+  <link rel="alternate" hreflang="en" href="./">
+
+  <!-- Schema.org — SoftwareApplication -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "VisIA",
+    "description": "Smartphone visual assistance app for visually impaired people. Compatible with smart glasses.",
+    "applicationCategory": "HealthApplication",
+    "operatingSystem": "iOS, Android",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "EUR"
+    }
+  }
+  </script>
+
+  <!-- Schema.org — FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How does VisIA work?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "You wear smart glasses or use your smartphone camera. VisIA analyses what you see using artificial intelligence and describes your surroundings through voice."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which devices are compatible?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "VisIA works on smartphones (iOS and Android) and is compatible with Ray-Ban Meta smart glasses, as well as various other smart glasses available on the market."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does VisIA work without the Internet?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "An Internet connection is required because the analysis is performed in the cloud. The app is optimised to work even on modest mobile connections."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is my data protected?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Your images are not stored after analysis. Recognition of your contacts remains private, and a privacy mode lets you disable this feature at any time."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What languages is VisIA available in?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "VisIA is available in French and English. You can switch languages instantly using a voice command."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="../assets/logo.png">
+  <link rel="apple-touch-icon" href="../assets/logo.png">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+
+  <!-- CSS (order: tokens > base > layout > components > animations > sections) -->
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/animations.css">
+  <link rel="stylesheet" href="../css/sections/header.css">
+  <link rel="stylesheet" href="../css/sections/hero.css">
+  <link rel="stylesheet" href="../css/sections/features.css">
+  <link rel="stylesheet" href="../css/sections/demo.css">
+  <link rel="stylesheet" href="../css/sections/architecture.css">
+  <link rel="stylesheet" href="../css/sections/stats.css">
+  <link rel="stylesheet" href="../css/sections/about.css">
+  <link rel="stylesheet" href="../css/sections/faq.css">
+  <link rel="stylesheet" href="../css/sections/testimonials.css">
+  <link rel="stylesheet" href="../css/sections/contact.css">
+  <link rel="stylesheet" href="../css/sections/footer.css">
+  <link rel="stylesheet" href="../css/sections/cookie-banner.css">
+
+  <!-- JS -->
+  <script type="module" src="../js/app.js" defer></script>
+</head>
+<body>
+  <!-- Skip link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ========== HEADER ========== -->
+  <header class="site-header" role="banner">
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#" class="nav-logo" aria-label="VisIA — Home">
+        <img src="../assets/logo.png" alt="VisIA" class="nav-logo-img" width="36" height="36">
+        <span class="nav-logo-text">VisIA</span>
+      </a>
+
+      <button class="nav-hamburger" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <ul id="nav-menu" class="nav-links" role="list">
+        <li><a href="#features" class="nav-link">Features</a></li>
+        <li><a href="#demo" class="nav-link">Demo</a></li>
+        <li><a href="#how-it-works" class="nav-link">How it works</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#faq" class="nav-link">FAQ</a></li>
+        <li><a href="#contact" class="nav-link nav-link--cta">Try VisIA</a></li>
+      </ul>
+
+      <div class="nav-lang" aria-label="Change language">
+        <a href="../" class="nav-lang-link">FR</a>
+        <span class="nav-lang-sep">|</span>
+        <span class="nav-lang-current" aria-current="true">EN</span>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ========== MAIN ========== -->
+  <main id="main-content" role="main">
+
+    <!-- HERO -->
+    <section id="hero" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content" data-animate>
+          <span class="hero-eyebrow">AI-powered vision assistant</span>
+          <h1 class="hero-title">
+            Your <span class="gradient-text">smart</span> visual assistant, in real time
+          </h1>
+          <p class="hero-subtitle">
+            VisIA is a smartphone app that helps visually impaired people
+            perceive, understand, and interact with their surroundings.
+            Compatible with Ray-Ban Meta smart glasses and many more.
+          </p>
+          <div class="hero-actions">
+            <a href="#features" class="btn btn-primary">Explore features</a>
+            <a href="#demo" class="btn btn-outline">Watch the demo</a>
+          </div>
+          <div class="store-badges">
+            <a href="#" class="store-badge" aria-label="Coming soon on the App Store">
+              <svg width="120" height="40" viewBox="0 0 120 40" fill="none" aria-hidden="true">
+                <rect width="120" height="40" rx="8" fill="#1A1A2E"/>
+                <text x="60" y="16" text-anchor="middle" fill="#8888A0" font-size="8" font-family="DM Sans, sans-serif">Coming soon on</text>
+                <text x="60" y="28" text-anchor="middle" fill="#F0F0F5" font-size="11" font-weight="600" font-family="DM Sans, sans-serif">App Store</text>
+              </svg>
+            </a>
+            <a href="#" class="store-badge" aria-label="Coming soon on Google Play">
+              <svg width="135" height="40" viewBox="0 0 135 40" fill="none" aria-hidden="true">
+                <rect width="135" height="40" rx="8" fill="#1A1A2E"/>
+                <text x="67" y="16" text-anchor="middle" fill="#8888A0" font-size="8" font-family="DM Sans, sans-serif">Coming soon on</text>
+                <text x="67" y="28" text-anchor="middle" fill="#F0F0F5" font-size="11" font-weight="600" font-family="DM Sans, sans-serif">Google Play</text>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="hero-visual" data-animate data-animate-delay="200">
+          <!-- Smartphone mockup -->
+          <div class="hero-mockup">
+            <div class="hero-mockup-frame" aria-hidden="true">
+              <div class="hero-mockup-screen">
+                <div class="orb-wrapper orb-wrapper--small">
+                  <div class="orb-glow" aria-hidden="true"></div>
+                  <div class="orb" aria-hidden="true"></div>
+                </div>
+                <p class="hero-mockup-label">VisIA Interface</p>
+              </div>
+            </div>
+            <!-- Uncomment when the image is ready:
+            <img src="../assets/mockup-app.png" alt="VisIA app on smartphone" class="hero-mockup-img">
+            -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features" class="features section-alt">
+      <div class="container">
+        <div class="section-header" data-animate>
+          <h2 class="section-title">Understand everything, <span class="gradient-text">by voice</span></h2>
+          <p class="section-subtitle">
+            Just ask, and VisIA describes what surrounds you. Reading, recognition,
+            search — everything happens by voice, in real time.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <!-- Feature 1: Scene -->
+          <div class="glass-card feature-card" data-animate data-animate-delay="0">
+            <div class="feature-icon">
+              <img src="../assets/icons/eye.svg" alt="" aria-hidden="true" width="32" height="32">
+            </div>
+            <h3 class="feature-title">Scene understanding</h3>
+            <p class="feature-desc">
+              Get a description of your surroundings, detect objects, identify places, and recognise colours.
+            </p>
+          </div>
+
+          <!-- Feature 2: Reading -->
+          <div class="glass-card feature-card" data-animate data-animate-delay="80">
+            <div class="feature-icon">
+              <img src="../assets/icons/document.svg" alt="" aria-hidden="true" width="32" height="32">
+            </div>
+            <h3 class="feature-title">Text reading</h3>
+            <p class="feature-desc">
+              Read mail, labels, menus, signs, and documents. VisIA extracts and summarises the key information.
+            </p>
+          </div>
+
+          <!-- Feature 3: People -->
+          <div class="glass-card feature-card" data-animate data-animate-delay="160">
+            <div class="feature-icon">
+              <img src="../assets/icons/users.svg" alt="" aria-hidden="true" width="32" height="32">
+            </div>
+            <h3 class="feature-title">People recognition</h3>
+            <p class="feature-desc">
+              Identify your loved ones, get descriptions of people around you, their clothing, and their expressions.
+            </p>
+          </div>
+
+          <!-- Feature 4: Search -->
+          <div class="glass-card feature-card" data-animate data-animate-delay="240">
+            <div class="feature-icon">
+              <img src="../assets/icons/search.svg" alt="" aria-hidden="true" width="32" height="32">
+            </div>
+            <h3 class="feature-title">Smart search</h3>
+            <p class="feature-desc">
+              Ask VisIA to find an object, a colour, some text, or a person — it alerts you as soon as it spots it.
+            </p>
+          </div>
+
+          <!-- Feature 5: Web -->
+          <div class="glass-card feature-card" data-animate data-animate-delay="320">
+            <div class="feature-icon">
+              <img src="../assets/icons/globe.svg" alt="" aria-hidden="true" width="32" height="32">
+            </div>
+            <h3 class="feature-title">Web access</h3>
+            <p class="feature-desc">
+              Voice-powered web search, news, nearby places with GPS, and information enrichment.
+            </p>
+          </div>
+
+          <!-- Feature 6: Codes -->
+          <div class="glass-card feature-card" data-animate data-animate-delay="400">
+            <div class="feature-icon">
+              <img src="../assets/icons/qrcode.svg" alt="" aria-hidden="true" width="32" height="32">
+            </div>
+            <h3 class="feature-title">Code scanning</h3>
+            <p class="feature-desc">
+              QR codes and barcodes with automatic enrichment: products, links, contacts.
+            </p>
+          </div>
+
+          <!-- Feature 7: Voice -->
+          <div class="glass-card feature-card" data-animate data-animate-delay="480">
+            <div class="feature-icon">
+              <img src="../assets/icons/mic.svg" alt="" aria-hidden="true" width="32" height="32">
+            </div>
+            <h3 class="feature-title">100% voice-driven</h3>
+            <p class="feature-desc">
+              Speak naturally, interrupt at any time, use a wake word. No screen needed.
+            </p>
+          </div>
+
+          <!-- Feature 8: Bilingual -->
+          <div class="glass-card feature-card" data-animate data-animate-delay="560">
+            <div class="feature-icon">
+              <img src="../assets/icons/language.svg" alt="" aria-hidden="true" width="32" height="32">
+            </div>
+            <h3 class="feature-title">Bilingual FR / EN</h3>
+            <p class="feature-desc">
+              Native French and English support, with instant language switching by voice command.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEMO -->
+    <section id="demo" class="demo">
+      <div class="container">
+        <div class="section-header" data-animate>
+          <h2 class="section-title">VisIA <span class="gradient-text">in action</span></h2>
+          <p class="section-subtitle">
+            See how VisIA transforms the daily experience of visually impaired people.
+          </p>
+        </div>
+
+        <div class="demo-video-wrapper" data-animate data-animate-delay="150">
+          <div class="demo-video-placeholder">
+            <button class="demo-play-btn" aria-label="Play the demo video">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <circle cx="24" cy="24" r="24" fill="rgba(255,255,255,0.9)"/>
+                <path d="M19 14L35 24L19 34V14Z" fill="#B464FF"/>
+              </svg>
+            </button>
+            <p class="demo-placeholder-text">Demo video coming soon</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section id="how-it-works" class="how-it-works section-alt">
+      <div class="container">
+        <div class="section-header" data-animate>
+          <h2 class="section-title">How <span class="gradient-text">it works</span></h2>
+          <p class="section-subtitle">
+            A smartphone app, smart glasses, and the power of cloud AI.
+          </p>
+        </div>
+
+        <div class="architecture-grid">
+          <div class="architecture-text" data-animate>
+            <p>
+              VisIA installs on your smartphone and connects to your smart glasses.
+              The app sends images and audio to our remote servers, which analyse
+              your surroundings in real time and respond to you by voice.
+            </p>
+            <ul class="architecture-highlights">
+              <li>Simple, intuitive smartphone app</li>
+              <li>Compatible with Ray-Ban Meta, Chinese smart glasses, and more</li>
+              <li>Also works with just the phone camera</li>
+              <li>Instant voice responses, hands-free</li>
+            </ul>
+          </div>
+
+          <div class="architecture-diagram" data-animate data-animate-delay="200">
+            <div class="arch-tier arch-tier--client">
+              <div class="arch-tier-badge">Smart glasses</div>
+              <span class="arch-tier-tech">Ray-Ban Meta · Smart glasses · Camera</span>
+            </div>
+            <div class="arch-connector" aria-hidden="true">
+              <span class="arch-connector-label">Bluetooth/WiFi</span>
+            </div>
+            <div class="arch-tier arch-tier--server">
+              <div class="arch-tier-badge">Smartphone app</div>
+              <span class="arch-tier-tech">iOS · Android · Voice interface</span>
+            </div>
+            <div class="arch-connector" aria-hidden="true">
+              <span class="arch-connector-label">Internet</span>
+            </div>
+            <div class="arch-tier arch-tier--ai">
+              <div class="arch-tier-badge">AI Cloud</div>
+              <span class="arch-tier-tech">Real-time analysis · Instant response</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section id="stats" class="stats">
+      <div class="container">
+        <div class="stats-grid" data-animate>
+          <div class="stat-item">
+            <span class="stat-number" data-target="40" data-suffix="+">0</span>
+            <span class="stat-label">Available actions</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-target="2">0</span>
+            <span class="stat-label">Supported languages</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-prefix="<" data-target="2" data-suffix="s">0</span>
+            <span class="stat-label">Response time</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-target="100" data-suffix="%">0</span>
+            <span class="stat-label">Hands-free</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS / USE CASES -->
+    <section id="testimonials" class="testimonials section-alt">
+      <div class="container">
+        <div class="section-header" data-animate>
+          <h2 class="section-title">They use <span class="gradient-text">VisIA</span></h2>
+          <p class="section-subtitle">
+            Everyday situations transformed by smart visual assistance.
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+          <div class="glass-card testimonial-card" data-animate data-animate-delay="0">
+            <div class="testimonial-avatar" aria-hidden="true"></div>
+            <blockquote class="testimonial-quote">
+              "Every morning, I read my mail on my own. VisIA describes the letters, reads the amounts, and summarises the essentials."
+            </blockquote>
+            <div class="testimonial-author">
+              <span class="testimonial-name">Marie, 67</span>
+              <span class="testimonial-context">Daily reading</span>
+            </div>
+          </div>
+
+          <div class="glass-card testimonial-card" data-animate data-animate-delay="120">
+            <div class="testimonial-avatar" aria-hidden="true"></div>
+            <blockquote class="testimonial-quote">
+              "With my smart glasses, I walk around the city with confidence. VisIA describes obstacles, signs, and pedestrian crossings."
+            </blockquote>
+            <div class="testimonial-author">
+              <span class="testimonial-name">Paul, 34</span>
+              <span class="testimonial-context">Getting around the city</span>
+            </div>
+          </div>
+
+          <div class="glass-card testimonial-card" data-animate data-animate-delay="240">
+            <div class="testimonial-avatar" aria-hidden="true"></div>
+            <blockquote class="testimonial-quote">
+              "At family gatherings, I ask VisIA who is in the room. It recognises my loved ones and describes new faces."
+            </blockquote>
+            <div class="testimonial-author">
+              <span class="testimonial-name">Sophie, 52</span>
+              <span class="testimonial-context">Social life</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about section-alt">
+      <div class="container">
+        <div class="about-content" data-animate>
+          <h2 class="section-title">About <span class="gradient-text">VisIA</span></h2>
+          <p class="about-text">
+            VisIA was born from a simple belief: the visual world should be accessible to everyone.
+            Our mission is to provide visually impaired people with a smart, voice-driven,
+            real-time companion that understands what they cannot see.
+          </p>
+          <p class="about-text">
+            Through artificial intelligence and smart glasses, VisIA turns
+            every moment into an experience that is described, understood, and shared. One app,
+            one pair of glasses, and the world opens up to you.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="faq">
+      <div class="container">
+        <div class="section-header" data-animate>
+          <h2 class="section-title">Frequently asked <span class="gradient-text">questions</span></h2>
+        </div>
+
+        <div class="faq-list" data-animate data-animate-delay="100">
+          <details class="faq-item">
+            <summary class="faq-question">How does VisIA work?</summary>
+            <div class="faq-answer">
+              <p>
+                You wear smart glasses or use your smartphone camera.
+                VisIA analyses what you see using artificial intelligence and
+                describes your surroundings by voice. You ask a question, VisIA answers.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">Which devices are compatible?</summary>
+            <div class="faq-answer">
+              <p>
+                VisIA works on smartphones (iOS and Android) and is compatible with
+                Ray-Ban Meta smart glasses, as well as various other smart glasses
+                available on the market. The app also works without glasses, using just the phone camera.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">Does VisIA work without the Internet?</summary>
+            <div class="faq-answer">
+              <p>
+                An Internet connection is required because the analysis is performed on our
+                cloud servers. The app is optimised to work even on modest mobile connections,
+                with very short response times.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">Is my data protected?</summary>
+            <div class="faq-answer">
+              <p>
+                Yes. Your images are not stored after analysis. Recognition of your
+                loved ones remains private, and a privacy mode lets you disable this
+                feature at any time.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">What languages is VisIA available in?</summary>
+            <div class="faq-answer">
+              <p>
+                VisIA is available in French and English. You can switch languages
+                instantly using a voice command, with no manual interaction.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">How can I try VisIA?</summary>
+            <div class="faq-answer">
+              <p>
+                Get in touch with us to arrange a personalised demonstration.
+                We are actively looking for partners and testers to help
+                shape VisIA around real user needs.
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <div class="contact-content" data-animate>
+          <h2 class="section-title">Ready to discover <span class="gradient-text">VisIA</span>?</h2>
+          <p class="section-subtitle">
+            Get in touch for a demonstration or partnership.
+          </p>
+          <div class="contact-actions">
+            <a href="mailto:contact@visia.fr" class="btn btn-primary">Request a demo</a>
+            <a href="mailto:contact@visia.fr" class="btn btn-outline">Contact us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="../assets/logo.png" alt="VisIA" class="footer-logo-img" width="32" height="32">
+        <span class="footer-logo">VisIA</span>
+        <p class="footer-tagline">Smart visual assistant for visually impaired people</p>
+      </div>
+      <div class="footer-links">
+        <a href="#features">Features</a>
+        <a href="#faq">FAQ</a>
+        <a href="mailto:contact@visia.fr">Contact</a>
+      </div>
+      <div class="footer-legal-links">
+        <a href="legal-notice.html">Legal notice</a>
+        <a href="privacy-policy.html">Privacy policy</a>
+      </div>
+      <div class="footer-legal">
+        <p>&copy; 2025 VisIA. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <!-- GDPR Cookie Banner -->
+  <div id="cookie-banner" class="cookie-banner" role="dialog" aria-label="Cookie consent" hidden>
+    <div class="cookie-banner-content">
+      <p>This site uses cookies to improve your experience. By continuing, you accept our <a href="privacy-policy.html">privacy policy</a>.</p>
+      <div class="cookie-banner-actions">
+        <button class="btn btn-primary btn--sm" id="cookie-accept">Accept</button>
+        <button class="btn btn-outline btn--sm" id="cookie-refuse">Decline</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

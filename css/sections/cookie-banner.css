@@ -1,0 +1,55 @@
+/* ============================================================
+   cookie-banner.css — Bandeau RGPD
+   ============================================================ */
+
+.cookie-banner {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 200;
+  background: rgba(26, 26, 46, 0.95);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border-top: 1px solid rgba(180, 100, 255, 0.15);
+  padding: var(--sp-xl) var(--sp-2xl);
+}
+
+.cookie-banner[hidden] {
+  display: none;
+}
+
+.cookie-banner-content {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-xl);
+  flex-wrap: wrap;
+}
+
+.cookie-banner-content p {
+  font-size: var(--fs-sm);
+  color: var(--text-inverse);
+  line-height: var(--lh-normal);
+  flex: 1;
+  min-width: 280px;
+}
+
+.cookie-banner-content a {
+  color: var(--accent-cyan);
+  text-decoration: underline;
+}
+
+.cookie-banner-actions {
+  display: flex;
+  gap: var(--sp-sm);
+  flex-shrink: 0;
+}
+
+.btn--sm {
+  padding: var(--sp-sm) var(--sp-lg);
+  font-size: var(--fs-sm);
+  min-height: 36px;
+}

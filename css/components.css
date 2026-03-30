@@ -1,0 +1,113 @@
+/* ============================================================
+   components.css — Boutons, cartes glass, badges, icônes
+   ============================================================ */
+
+/* ── Buttons ──────────────────────────────────── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-sm);
+  padding: var(--sp-md) var(--sp-xl);
+  font-size: var(--fs-base);
+  font-weight: var(--fw-semibold);
+  line-height: 1;
+  border-radius: var(--radius-full);
+  min-height: 48px;
+  min-width: 44px;
+  transition:
+    transform var(--transition-fast) var(--ease-out-expo),
+    box-shadow var(--transition-base) var(--ease-out-expo),
+    background var(--transition-base) var(--ease-out-expo);
+  white-space: nowrap;
+}
+
+.btn-primary {
+  background: var(--accent-gradient);
+  color: white;
+  border: none;
+  box-shadow: 0 4px 16px rgba(180, 100, 255, 0.25);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(180, 100, 255, 0.35);
+}
+
+.btn-primary:active {
+  transform: translateY(0);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--accent-violet);
+  border: 2px solid var(--glass-border);
+  box-shadow: none;
+}
+
+.btn-outline:hover {
+  border-color: var(--glass-border-hover);
+  background: rgba(180, 100, 255, 0.05);
+  transform: translateY(-2px);
+}
+
+.btn-outline:active {
+  transform: translateY(0);
+}
+
+/* ── Glass Card ───────────────────────────────── */
+.glass-card {
+  background: var(--bg-glass);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--glass-shadow);
+  transition:
+    transform var(--transition-base) var(--ease-out-expo),
+    border-color var(--transition-base) var(--ease-out-expo),
+    box-shadow var(--transition-base) var(--ease-out-expo);
+}
+
+.glass-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--glass-border-hover);
+  box-shadow: var(--glass-shadow-hover);
+}
+
+/* Fallback si backdrop-filter non supporté */
+@supports not (backdrop-filter: blur(1px)) {
+  .glass-card {
+    background: rgba(255, 255, 255, 0.92);
+  }
+}
+
+/* ── Badge ────────────────────────────────────── */
+.badge {
+  display: inline-block;
+  padding: var(--sp-xs) var(--sp-md);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-semibold);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  border-radius: var(--radius-full);
+  background: rgba(180, 100, 255, 0.1);
+  color: var(--accent-violet);
+}
+
+/* ── Feature icon circle ──────────────────────── */
+.feature-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-md);
+  background: linear-gradient(135deg, rgba(180, 100, 255, 0.1), rgba(0, 212, 255, 0.08));
+  margin-bottom: var(--sp-lg);
+}
+
+.feature-icon img {
+  width: 28px;
+  height: 28px;
+}

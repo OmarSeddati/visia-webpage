@@ -1,0 +1,30 @@
+/* ============================================================
+   contact.css — CTA final
+   ============================================================ */
+
+.contact {
+  background:
+    linear-gradient(135deg, rgba(180, 100, 255, 0.08), rgba(0, 212, 255, 0.05)),
+    var(--bg-section-alt);
+}
+
+.contact-content {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.contact-content .section-title {
+  margin-bottom: var(--sp-lg);
+}
+
+.contact-content .section-subtitle {
+  margin-bottom: var(--sp-2xl);
+}
+
+.contact-actions {
+  display: flex;
+  gap: var(--sp-lg);
+  justify-content: center;
+  flex-wrap: wrap;
+}

@@ -1,0 +1,23 @@
+/* ============================================================
+   about.css — Section à propos
+   ============================================================ */
+
+.about-content {
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.about-content .section-title {
+  margin-bottom: var(--sp-2xl);
+}
+
+.about-text {
+  font-size: var(--fs-md);
+  line-height: var(--lh-relaxed);
+  margin-bottom: var(--sp-xl);
+}
+
+.about-text:last-child {
+  margin-bottom: 0;
+}

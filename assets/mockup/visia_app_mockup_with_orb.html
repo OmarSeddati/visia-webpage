@@ -1,0 +1,97 @@
+<style>
+.phone{width:280px;margin:0 auto;background:var(--color-background-secondary);border-radius:36px;border:2px solid var(--color-border-secondary);overflow:hidden;position:relative}
+.notch{width:60px;height:6px;background:var(--color-text-tertiary);opacity:.3;border-radius:3px;margin:8px auto 0}
+.screen{margin:6px 10px 10px;border-radius:28px;overflow:hidden;background:var(--color-background-primary);position:relative}
+.status{display:flex;justify-content:space-between;padding:6px 16px;font-size:10px;color:var(--color-text-tertiary)}
+.app-header{text-align:center;font-size:14px;font-weight:500;color:var(--color-text-primary);padding:4px 0 8px}
+.camera-preview{margin:0 12px;height:120px;background:#1a1a2e;border-radius:12px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.camera-preview span{font-size:10px;color:#fff;opacity:.45}
+.cam-ring{width:36px;height:36px;border:1.5px solid rgba(255,255,255,.35);border-radius:50%;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%)}
+.cam-dot{width:14px;height:14px;border:1px solid rgba(255,255,255,.35);border-radius:50%;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%)}
+.cam-label{position:absolute;bottom:8px;left:50%;transform:translateX(-50%)}
+.orb-area{display:flex;flex-direction:column;align-items:center;padding:20px 0 8px;position:relative}
+.orb-container{width:120px;height:120px;position:relative;cursor:pointer}
+.orb-glow{position:absolute;inset:-20px;border-radius:50%;background:radial-gradient(circle,rgba(127,119,221,.3) 0%,rgba(29,158,117,.15) 50%,transparent 70%);animation:pulse 3s ease-in-out infinite}
+.orb-sphere{width:120px;height:120px;border-radius:50%;background:radial-gradient(circle at 35% 35%,rgba(175,169,236,.9),rgba(127,119,221,.8) 40%,rgba(83,74,183,.7) 60%,rgba(29,158,117,.6) 80%,rgba(15,110,86,.5));box-shadow:0 0 40px rgba(127,119,221,.3),inset 0 -20px 40px rgba(29,158,117,.3),inset 0 20px 30px rgba(175,169,236,.2);animation:rotate 8s linear infinite}
+.orb-highlight{position:absolute;top:18px;left:28px;width:32px;height:24px;border-radius:50%;background:rgba(255,255,255,.25);filter:blur(4px)}
+.orb-ring{position:absolute;inset:-4px;border-radius:50%;border:1.5px solid transparent;border-top-color:rgba(127,119,221,.4);border-right-color:rgba(29,158,117,.3);animation:spin 4s linear infinite}
+@keyframes pulse{0%,100%{opacity:.6;transform:scale(1)}50%{opacity:1;transform:scale(1.08)}}
+@keyframes rotate{0%{filter:hue-rotate(0deg)}100%{filter:hue-rotate(30deg)}}
+@keyframes spin{0%{transform:rotate(0deg)}100%{transform:rotate(360deg)}}
+@keyframes waveAnim{0%,100%{transform:scaleY(1)}50%{transform:scaleY(1.6)}}
+.orb-label{font-size:10px;color:var(--color-text-tertiary);margin-top:12px}
+.response{margin:12px 12px 0;padding:10px 12px;background:var(--color-background-secondary);border-radius:12px;border:.5px solid var(--color-border-tertiary)}
+.response-header{display:flex;align-items:center;gap:6px;margin-bottom:4px}
+.response-icon{width:16px;height:16px}
+.response-name{font-size:11px;color:var(--color-text-primary);font-weight:500}
+.response-text{font-size:11px;color:var(--color-text-secondary);line-height:1.5}
+.user-bubble{margin:8px 12px 0;margin-left:auto;width:fit-content;max-width:80%;padding:8px 14px;background:rgba(127,119,221,.12);border-radius:12px;border:.5px solid rgba(127,119,221,.2);font-size:11px;color:var(--color-text-primary)}
+.wave-bars{display:flex;align-items:center;gap:4px;justify-content:center;margin-top:12px;height:30px}
+.wave-bar{width:5px;border-radius:3px;background:linear-gradient(to top,#7F77DD,#1D9E75);opacity:.6}
+.wave-bar:nth-child(1){height:14px;animation:waveAnim 1.2s ease-in-out infinite .0s}
+.wave-bar:nth-child(2){height:22px;animation:waveAnim 1.2s ease-in-out infinite .1s}
+.wave-bar:nth-child(3){height:30px;animation:waveAnim 1.2s ease-in-out infinite .2s}
+.wave-bar:nth-child(4){height:24px;animation:waveAnim 1.2s ease-in-out infinite .3s}
+.wave-bar:nth-child(5){height:16px;animation:waveAnim 1.2s ease-in-out infinite .4s}
+.wave-bar:nth-child(6){height:10px;animation:waveAnim 1.2s ease-in-out infinite .5s}
+.bottom-nav{display:flex;justify-content:space-around;padding:8px 0 12px;border-top:.5px solid var(--color-border-tertiary);margin-top:12px}
+.nav-item{text-align:center;font-size:8px;color:var(--color-text-tertiary)}
+.nav-item.active{color:#7F77DD}
+.nav-dot{width:6px;height:6px;border-radius:50%;margin:0 auto 3px}
+.caption{text-align:center;font-size:13px;color:var(--color-text-secondary);margin-top:16px}
+.badges{display:flex;justify-content:center;gap:10px;margin-top:12px}
+.badge{padding:5px 14px;border-radius:14px;font-size:10px}
+.badge--purple{background:rgba(127,119,221,.1);border:.5px solid rgba(127,119,221,.3);color:#534AB7}
+.badge--green{background:rgba(29,158,117,.1);border:.5px solid rgba(29,158,117,.3);color:#0F6E56}
+.compat{text-align:center;font-size:11px;color:var(--color-text-tertiary);margin-top:10px}
+</style>
+<div style="padding:1rem 0">
+<div class="phone">
+  <div class="notch"></div>
+  <div class="screen">
+    <div class="status"><span>9:41</span><span>87%</span></div>
+    <div class="app-header">VisIA</div>
+    <div class="camera-preview">
+      <div class="cam-ring"></div>
+      <div class="cam-dot"></div>
+      <span class="cam-label">Caméra en direct</span>
+    </div>
+    <div class="orb-area">
+      <div class="orb-container">
+        <div class="orb-glow"></div>
+        <div class="orb-sphere"></div>
+        <div class="orb-highlight"></div>
+        <div class="orb-ring"></div>
+      </div>
+      <div class="orb-label">Appuyez pour parler</div>
+    </div>
+    <div class="wave-bars">
+      <div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div>
+      <div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div>
+    </div>
+    <div class="user-bubble">« Qu'est-ce que je vois ? »</div>
+    <div class="response">
+      <div class="response-header">
+        <svg class="response-icon" viewBox="0 0 24 24" fill="none">
+          <path d="M3 12Q8 5 12 5Q16 5 21 12Q16 19 12 19Q8 19 3 12Z" stroke="#7F77DD" stroke-width="1.5"/>
+          <circle cx="12" cy="12" r="3.5" fill="#7F77DD"/>
+        </svg>
+        <span class="response-name">VisIA</span>
+      </div>
+      <div class="response-text">Vous êtes face à un passage piéton. Le feu est rouge.</div>
+    </div>
+    <div class="bottom-nav">
+      <div class="nav-item"><div class="nav-dot" style="background:var(--color-text-tertiary)"></div>Accueil</div>
+      <div class="nav-item active"><div class="nav-dot" style="background:#7F77DD"></div>Assistant</div>
+      <div class="nav-item"><div class="nav-dot" style="background:var(--color-text-tertiary)"></div>Réglages</div>
+    </div>
+  </div>
+</div>
+<div class="caption">Interface VisIA — assistant vocal en temps réel</div>
+<div class="badges">
+  <span class="badge badge--purple">Interaction vocale</span>
+  <span class="badge badge--green">Temps réel</span>
+  <span class="badge badge--purple">100% souverain</span>
+</div>
+<div class="compat">Compatible smartphones + lunettes connectées</div>
+</div>

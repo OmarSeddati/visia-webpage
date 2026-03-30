@@ -1,0 +1,22 @@
+/* ============================================================
+   demo.css — Section vidéo de démonstration
+   ============================================================ */
+
+.demo .container {
+  max-width: 900px;
+}
+
+.demo-video-wrapper {
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+}
+
+.demo-video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: var(--bg-dark);
+  object-fit: contain;
+}

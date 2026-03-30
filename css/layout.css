@@ -1,0 +1,71 @@
+/* ============================================================
+   layout.css — Containers, grilles, breakpoints responsive
+   ============================================================ */
+
+/* ── Container ────────────────────────────────── */
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 var(--container-padding);
+}
+
+/* ── Section defaults ─────────────────────────── */
+section {
+  padding: var(--section-padding);
+}
+
+.section-alt {
+  background-color: var(--bg-section-alt);
+}
+
+/* ── Section header (titre + sous-titre centrés) */
+.section-header {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto var(--sp-4xl);
+}
+
+.section-title {
+  font-size: var(--fs-2xl);
+  margin-bottom: var(--sp-lg);
+}
+
+.section-subtitle {
+  font-size: var(--fs-md);
+  color: var(--text-secondary);
+}
+
+/* ── Responsive breakpoints (mobile-first) ────── */
+
+/* sm: 640px */
+@media (min-width: 640px) {
+  :root {
+    --container-padding: var(--sp-2xl);
+  }
+
+  .section-title {
+    font-size: var(--fs-xl);
+  }
+}
+
+/* md: 768px */
+@media (min-width: 768px) {
+  .section-title {
+    font-size: var(--fs-2xl);
+  }
+}
+
+/* lg: 1024px */
+@media (min-width: 1024px) {
+  .section-title {
+    font-size: var(--fs-2xl);
+  }
+}
+
+/* xl: 1280px */
+@media (min-width: 1280px) {
+  :root {
+    --container-padding: var(--sp-3xl);
+  }
+}
