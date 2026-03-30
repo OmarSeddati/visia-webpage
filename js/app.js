@@ -7,7 +7,7 @@ import { initCounter } from './counter.js';
 import { initMobileMenu } from './mobile-menu.js';
 import { initNavHighlighter } from './nav-highlighter.js';
 import { initOrb } from './orb.js';
-import { initCookieBanner } from './cookie-banner.js';
+import { initConsentBanner } from './consent-banner.js';
 
 document.addEventListener('DOMContentLoaded', () => {
   initScrollAnimator();
@@ -15,5 +15,5 @@ document.addEventListener('DOMContentLoaded', () => {
   initMobileMenu();
   initNavHighlighter();
   initOrb();
-  initCookieBanner();
+  initConsentBanner();
 });

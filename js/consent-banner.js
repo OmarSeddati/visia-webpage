@@ -1,11 +1,11 @@
 /* ============================================================
-   cookie-banner.js — Bandeau RGPD avec localStorage
+   consent-banner.js — Bandeau RGPD avec localStorage
    ============================================================ */
 
-export function initCookieBanner() {
-  const banner = document.getElementById('cookie-banner');
-  const acceptBtn = document.getElementById('cookie-accept');
-  const refuseBtn = document.getElementById('cookie-refuse');
+export function initConsentBanner() {
+  const banner = document.getElementById('consent-banner');
+  const acceptBtn = document.getElementById('consent-accept');
+  const refuseBtn = document.getElementById('consent-refuse');
 
   if (!banner || !acceptBtn || !refuseBtn) return;
 

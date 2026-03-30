@@ -35,7 +35,7 @@ CSS_FILES=(
   "css/sections/testimonials.css"
   "css/sections/contact.css"
   "css/sections/footer.css"
-  "css/sections/cookie-banner.css"
+  "css/sections/consent-banner.css"
 )
 
 for file in "${CSS_FILES[@]}"; do
